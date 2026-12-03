@@ -1,0 +1,22 @@
+:root {
+  /* Colors - 將由 /2-tokens 自動補充或更新 */
+  --color-primary-500: #2563eb;
+  --color-primary-600: #1d4ed8;
+  --color-neutral-100: #f3f4f6;
+  --color-neutral-900: #111827;
+
+  /* Typography */
+  --font-family-base: system-ui, -apple-system, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+
+  /* Spacing */
+  --spacing-2: 0.5rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}
